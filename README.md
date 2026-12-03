@@ -53,17 +53,6 @@ A **lista para assistir** fica no arquivo `assistir.csv` e, na memória, é um *
 
 Leia a docstring de cada função: ela explica o que a função recebe e o que deve devolver.
 
-## Dicas
-
-1. **`gravar_lista`:** escreva o cabeçalho com `writeheader()` e depois uma linha por filme. O título é a **chave** do dicionário, e não está dentro do valor, por isso use `.items()`.
-2. **`editar_filme`:** `novo = lista[titulo]` é só um segundo nome para o **mesmo** dicionário. Sem o `.copy()`, o `.update()` muda o original, e o "Antes" e o "Depois" da opção 5 aparecem iguais.
-3. **`filtrar_por_anos`:** a leitura é `[filme for filme in filmes if condição]`. O ano entra se for maior ou igual a `inicio` **e** menor ou igual a `fim`.
-4. **`relatorio_generos`:** monte os sets de `"Assistido"` e de `"Quero ver"` com `generos_da_lista`, e o set de todos os gêneros do catálogo com `set()` e `.add`. Depois:
-   `na_lista` = assistidos **ou** quero ver, `em_comum` = assistidos **e** quero ver,
-   `faltam` = catálogo **menos** `na_lista`. Devolva os três com `return na_lista, em_comum, faltam`.
-   Atenção: `{}` cria um dicionário vazio, e não um set.
-5. **`ordenar_filmes`:** use `sorted` (que devolve uma lista nova), e não `.sort()` (que devolve `None`). O `key` recebe a função sem chamar: `key=lambda filme: filme["nota"]`. Para o maior primeiro, `reverse=True`.
-
 ## Valores para conferir
 
 `python consultas.py` deve mostrar:
