@@ -15,7 +15,7 @@ def generos_da_lista(lista, status):
 
 
 def filtrar_por_anos(filmes, inicio, fim):
-    """ITEM 3: devolve só os filmes lançados entre inicio e fim (incluindo os dois)."""
+    """ITEM 3: devolve apenas os filmes lançados entre inicio e fim (incluindo os dois)."""
     # TODO: implemente esta função
     pass
 
@@ -26,7 +26,7 @@ def relatorio_generos(filmes, lista):
     - na_lista: gêneros dos filmes assistidos OU dos que quero ver (|)
     - em_comum: gêneros que aparecem nos assistidos E nos que quero ver (&)
     - faltam: gêneros do catálogo que ainda não estão na lista (-)
-    Use generos_da_lista para montar os sets de "Assistido" e de "Quero ver".
+    Use a função generos_da_lista para montar os sets de "Assistido" e de "Quero ver".
     """
     # TODO: implemente esta função
     pass
@@ -36,7 +36,7 @@ def ordenar_filmes(filmes, criterio):
     """ITEM 5: devolve uma lista nova com os filmes ordenados pelo critério escolhido.
 
     Critérios (veja CRITERIOS): "Título" (A-Z), "Maior nota" e "Mais recente"
-    (maior primeiro, com reverse=True) e "Menor duração". Outro texto: devolve como veio.
+    (maior primeiro, com reverse=True) e "Menor duração". Outro texto: devolve os filmes originais inalterados.
     """
     # TODO: implemente esta função
     pass

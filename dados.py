@@ -8,7 +8,7 @@ from pathlib import Path
 PASTA = Path(__file__).parent
 CAMINHO_FILMES = PASTA / "filmes.csv"
 CAMINHO_LISTA = PASTA / "assistir.csv"
-CAMINHO_TESTE = PASTA / "teste_lista.csv"  # usado só no teste
+CAMINHO_TESTE = PASTA / "teste_lista.csv"  # usado apenas no teste
 
 CAMPOS_LISTA = ["titulo", "ano", "genero", "duracao", "status", "nota_pessoal"]
 
@@ -64,7 +64,7 @@ def gravar_lista(lista, caminho=CAMINHO_LISTA):
 
 
 def editar_filme(lista, titulo, status, nota_pessoal):
-    """ITEM 2: devolve uma CÓPIA do filme com o status e a nota pessoal novos.
+    """ITEM 2: devolve uma CÓPIA do filme com o status e a nota pessoal.
 
     A lista original não muda: quem chama decide se guarda a cópia ou não.
     """
